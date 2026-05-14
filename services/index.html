@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan — dr. Ahmad Faris, Sp.JP</title>
+  <meta name="description" content="Layanan kardiologi komprehensif oleh dr. Ahmad Faris, Sp.JP — ekokardiografi, intervensi koroner, manajemen gagal jantung, holter EKG, dan konsultasi preventif." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#1B4F72', light: '#2471A3', dark: '#0E2D42' },
+            gold: { DEFAULT: '#C4973A', light: '#D4AC5A' },
+            warm: { DEFAULT: '#F5EFE8', dark: '#EBE0D0' },
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" aria-label="Main navigation">
+  <div class="container navbar-inner">
+    <a href="/" class="navbar-logo" aria-label="dr. Ahmad Faris - Beranda">
+      <span class="navbar-logo-name">dr. Ahmad Faris, Sp.JP</span>
+      <span class="navbar-logo-title">Spesialis Jantung & Pembuluh Darah</span>
+    </a>
+    <div class="navbar-nav" role="list">
+      <a href="/" class="nav-link" role="listitem">Beranda</a>
+      <a href="/about/" class="nav-link" role="listitem">Tentang</a>
+      <a href="/services/" class="nav-link active" role="listitem">Layanan</a>
+      <a href="/contact/" class="nav-link" role="listitem">Kontak</a>
+      <a href="/contact/" class="nav-cta" role="listitem">Buat Janji</a>
+    </div>
+    <button class="hamburger hide-desktop" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu hide-desktop" aria-hidden="true">
+  <a href="/" class="nav-link">Beranda</a>
+  <a href="/about/" class="nav-link">Tentang</a>
+  <a href="/services/" class="nav-link">Layanan</a>
+  <a href="/contact/" class="nav-link">Kontak</a>
+  <a href="/contact/" class="nav-cta">Buat Janji Temu</a>
+</div>
+
+<!-- PAGE HERO -->
+<section style="padding-top:72px;background:var(--clr-primary-dark);position:relative;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 100% 50%,rgba(196,151,58,0.08) 0%,transparent 60%);pointer-events:none;"></div>
+  <div class="container" style="padding-top:80px;padding-bottom:80px;">
+    <div class="max-w-2xl">
+      <span class="section-label" style="color:rgba(196,151,58,0.9);">Layanan Kami</span>
+      <h1 style="font-size:clamp(2rem,4vw,3.5rem);color:white;margin-bottom:20px;letter-spacing:-0.03em;">
+        Kardiologi Komprehensif,<br />
+        <em style="color:var(--clr-accent-light);">Satu Atap</em>
+      </h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.0625rem;line-height:1.75;max-width:520px;">
+        Dari pencegahan, diagnosis, hingga penanganan kondisi jantung paling kompleks — semua tersedia dengan standar pelayanan tertinggi.
+      </p>
+    </div>
+  </div>
+  <svg aria-hidden="true" viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto;">
+    <path d="M0 48L1440 48L1440 0C1200 32 840 48 720 48C600 48 240 32 0 0L0 48Z" fill="var(--clr-surface)"/>
+  </svg>
+</section>
+
+<!-- SERVICES GRID -->
+<section style="padding:80px 0 100px;background:var(--clr-surface);">
+  <div class="container">
+
+    <!-- Service 1 — full width feature -->
+    <div class="reveal" style="display:grid;grid-template-columns:1fr;gap:0;background:var(--clr-warm);border-radius:24px;overflow:hidden;margin-bottom:32px;">
+      <div class="grid md:grid-cols-2">
+        <div class="img-frame" style="height:400px;border-radius:0;">
+          <img src="/BrandAssets/eneko-urunuela-I2YSmEUAgDY-unsplash.jpg"
+            alt="Ekokardiografi lanjutan"
+            style="width:100%;height:100%;object-fit:cover;object-position:center 65%;" />
+          <div class="img-overlay"></div>
+        </div>
+        <div style="padding:48px;">
+          <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(27,79,114,0.1);padding:6px 14px;border-radius:100px;margin-bottom:20px;">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--clr-primary)" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            <span style="font-size:0.8rem;font-weight:600;color:var(--clr-primary);letter-spacing:0.06em;">LAYANAN UNGGULAN</span>
+          </div>
+          <h2 style="font-size:clamp(1.5rem,2.5vw,2.25rem);margin-bottom:16px;">Ekokardiografi Lanjutan</h2>
+          <div class="divider-gold"></div>
+          <p style="color:var(--clr-text-muted);margin-bottom:20px;line-height:1.75;font-size:0.9375rem;">
+            Ekokardiografi adalah pilar utama diagnosis kardiologi modern. Dengan teknologi ultrasonografi terkini, kami dapat mengevaluasi struktur anatomis jantung, fungsi sistolik dan diastolik, kondisi katup, serta aliran darah secara real-time — tanpa radiasi, tanpa rasa sakit.
+          </p>
+          <ul style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;list-style:none;">
+            <li style="display:flex;gap:10px;align-items:center;font-size:0.9rem;color:var(--clr-text-muted);">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Transthoracic Echocardiography (TTE) — evaluasi komprehensif
+            </li>
+            <li style="display:flex;gap:10px;align-items:center;font-size:0.9rem;color:var(--clr-text-muted);">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Transesophageal Echocardiography (TEE) 3D real-time
+            </li>
+            <li style="display:flex;gap:10px;align-items:center;font-size:0.9rem;color:var(--clr-text-muted);">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Speckle Tracking / Global Longitudinal Strain (GLS)
+            </li>
+            <li style="display:flex;gap:10px;align-items:center;font-size:0.9rem;color:var(--clr-text-muted);">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Stress Echocardiography (Dobutamine / Exercise)
+            </li>
+          </ul>
+          <a href="/contact/" class="btn btn-primary">Jadwalkan Pemeriksaan</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services grid 2-column -->
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <!-- Service 2 -->
+      <div class="card reveal" style="overflow:visible;">
+        <div class="img-frame" style="height:240px;border-radius:var(--radius-lg) var(--radius-lg) 0 0;">
+          <img src="/BrandAssets/online-marketing-hIgeoQjS_iE-unsplash.jpg"
+            alt="Kardiologi intervensi"
+            style="width:100%;height:100%;object-fit:cover;object-position:center center;" />
+          <div class="img-overlay"></div>
+        </div>
+        <div style="padding:32px;">
+          <div style="width:48px;height:48px;background:rgba(196,151,58,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;margin-top:-40px;position:relative;z-index:1;border:3px solid white;">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 style="font-size:1.25rem;margin-bottom:12px;">Kardiologi Intervensi (PCI)</h3>
+          <p style="color:var(--clr-text-muted);font-size:0.9rem;line-height:1.75;margin-bottom:20px;">
+            Prosedur kateterisasi jantung dan intervensi koroner perkutan untuk membuka penyumbatan arteri dengan stent, menggunakan teknik dan peralatan generasi terkini. Durasi recovery lebih singkat dibanding operasi bypass.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;">
+            <span class="specialty-tag" style="font-size:0.75rem;">Kateterisasi Diagnostik</span>
+            <span class="specialty-tag" style="font-size:0.75rem;">Drug-Eluting Stent</span>
+            <span class="specialty-tag" style="font-size:0.75rem;">IVUS / OCT</span>
+          </div>
+          <a href="/contact/" style="font-size:0.875rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:6px;">
+            Konsultasi
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="card reveal delay-100">
+        <div class="img-frame" style="height:240px;border-radius:var(--radius-lg) var(--radius-lg) 0 0;">
+          <img src="/BrandAssets/patty-brito-Y-3Dt0us7e0-unsplash.jpg"
+            alt="Manajemen gagal jantung"
+            style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
+          <div class="img-overlay"></div>
+        </div>
+        <div style="padding:32px;">
+          <div style="width:48px;height:48px;background:rgba(27,79,114,0.08);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;margin-top:-40px;position:relative;z-index:1;border:3px solid white;">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="var(--clr-primary)" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 style="font-size:1.25rem;margin-bottom:12px;">Program Gagal Jantung Terpadu</h3>
+          <p style="color:var(--clr-text-muted);font-size:0.9rem;line-height:1.75;margin-bottom:20px;">
+            Program manajemen gagal jantung komprehensif yang mencakup optimasi medikamentosa, edukasi pasien, monitoring jarak jauh, dan koordinasi dengan tim multidisiplin untuk meningkatkan kualitas hidup dan mengurangi rehospitalisasi.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;">
+            <span class="specialty-tag" style="font-size:0.75rem;">HFrEF & HFpEF</span>
+            <span class="specialty-tag" style="font-size:0.75rem;">CRT / ICD</span>
+            <span class="specialty-tag" style="font-size:0.75rem;">Remote Monitoring</span>
+          </div>
+          <a href="/contact/" style="font-size:0.875rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:6px;">
+            Konsultasi
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 3-column smaller services -->
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
+
+      <!-- Service 4 -->
+      <div class="card reveal" style="padding:32px;">
+        <div style="width:52px;height:52px;background:rgba(27,79,114,0.08);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+          <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="var(--clr-primary)" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+        </div>
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">Holter EKG 24–48 Jam</h3>
+        <p style="color:var(--clr-text-muted);font-size:0.875rem;line-height:1.7;margin-bottom:20px;">
+          Rekaman berkelanjutan aktivitas listrik jantung untuk mendeteksi aritmia, fibrilasi atrial, blok konduksi, dan episode iskemik tersembunyi dalam aktivitas sehari-hari.
+        </p>
+        <a href="/contact/" style="font-size:0.8125rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:5px;">
+          Pelajari Lebih
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="card reveal delay-100" style="padding:32px;">
+        <div style="width:52px;height:52px;background:rgba(196,151,58,0.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+          <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">Konsultasi Preventif Kardiovaskular</h3>
+        <p style="color:var(--clr-text-muted);font-size:0.875rem;line-height:1.7;margin-bottom:20px;">
+          Penilaian risiko kardiovaskular 10 tahun, profil lipid lanjutan, pemantauan tekanan darah ambulatory, dan rencana gaya hidup yang dipersonalisasi untuk mencegah sebelum terjadi.
+        </p>
+        <a href="/contact/" style="font-size:0.8125rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:5px;">
+          Pelajari Lebih
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="card reveal delay-200" style="padding:32px;">
+        <div style="width:52px;height:52px;background:rgba(27,79,114,0.08);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+          <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="var(--clr-primary)" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        </div>
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">Pencitraan Jantung Struktural</h3>
+        <p style="color:var(--clr-text-muted);font-size:0.875rem;line-height:1.7;margin-bottom:20px;">
+          Evaluasi penyakit katup jantung, kelainan kongenital, kardiomiopati, perikarditis, dan kondisi struktural lainnya menggunakan modalitas pencitraan multiplanar terkini.
+        </p>
+        <a href="/contact/" style="font-size:0.8125rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:5px;">
+          Pelajari Lebih
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service 7 -->
+      <div class="card reveal" style="padding:32px;">
+        <div style="width:52px;height:52px;background:rgba(196,151,58,0.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+          <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">Tilt Table Test & Vasovagal</h3>
+        <p style="color:var(--clr-text-muted);font-size:0.875rem;line-height:1.7;margin-bottom:20px;">
+          Evaluasi sinkop dan presinkop melalui uji tilt table — prosedur standar emas untuk mengidentifikasi penyebab pingsan yang berkaitan dengan respons otonom kardiovaskular.
+        </p>
+        <a href="/contact/" style="font-size:0.8125rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:5px;">
+          Pelajari Lebih
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service 8 -->
+      <div class="card reveal delay-100" style="padding:32px;">
+        <div style="width:52px;height:52px;background:rgba(27,79,114,0.08);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+          <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="var(--clr-primary)" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">Rehabilitasi Jantung</h3>
+        <p style="color:var(--clr-text-muted);font-size:0.875rem;line-height:1.7;margin-bottom:20px;">
+          Program rehabilitasi terstruktur pasca serangan jantung atau prosedur koroner, mencakup latihan terpandu, edukasi, dan dukungan psikologis untuk pemulihan optimal.
+        </p>
+        <a href="/contact/" style="font-size:0.8125rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:5px;">
+          Pelajari Lebih
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service 9 -->
+      <div class="card reveal delay-200" style="padding:32px;">
+        <div style="width:52px;height:52px;background:rgba(196,151,58,0.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+          <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="var(--clr-accent)" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+        </div>
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">Telemedicine & Second Opinion</h3>
+        <p style="color:var(--clr-text-muted);font-size:0.875rem;line-height:1.7;margin-bottom:20px;">
+          Konsultasi jarak jauh untuk pasien di luar Jakarta atau yang membutuhkan pendapat kedua. Analisis hasil EKG, ekokardiografi, dan laporan laboratorium secara daring.
+        </p>
+        <a href="/contact/" style="font-size:0.8125rem;font-weight:600;color:var(--clr-primary);display:inline-flex;align-items:center;gap:5px;">
+          Pelajari Lebih
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS / HOW IT WORKS -->
+<section class="reveal" style="padding:80px 0;background:var(--clr-warm);">
+  <div class="container">
+    <div class="text-center mb-16">
+      <span class="section-label" style="justify-content:center;">Alur Pelayanan</span>
+      <h2 style="font-size:clamp(1.75rem,3vw,2.5rem);">
+        Bagaimana Proses <em style="color:var(--clr-accent);">Konsultasi?</em>
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="reveal text-center" style="position:relative;">
+        <div style="width:64px;height:64px;background:var(--clr-primary);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:var(--shadow-md);">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:white;line-height:1;">1</span>
+        </div>
+        <h4 style="font-size:1rem;font-weight:600;margin-bottom:8px;">Buat Janji</h4>
+        <p style="font-size:0.875rem;color:var(--clr-text-muted);line-height:1.65;">Hubungi kami via telepon, WhatsApp, atau isi formulir online untuk menjadwalkan konsultasi.</p>
+        <!-- connector line -->
+        <div aria-hidden="true" class="hide-mobile" style="position:absolute;top:32px;left:calc(50% + 40px);right:calc(-50% + 40px);height:2px;background:linear-gradient(90deg,var(--clr-primary),var(--clr-accent));opacity:0.2;"></div>
+      </div>
+
+      <div class="reveal delay-100 text-center" style="position:relative;">
+        <div style="width:64px;height:64px;background:var(--clr-primary-light);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:var(--shadow-md);">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:white;line-height:1;">2</span>
+        </div>
+        <h4 style="font-size:1rem;font-weight:600;margin-bottom:8px;">Konsultasi Awal</h4>
+        <p style="font-size:0.875rem;color:var(--clr-text-muted);line-height:1.65;">dr. Faris akan mendengarkan keluhan, meninjau riwayat medis, dan melakukan pemeriksaan fisik menyeluruh.</p>
+        <div aria-hidden="true" class="hide-mobile" style="position:absolute;top:32px;left:calc(50% + 40px);right:calc(-50% + 40px);height:2px;background:linear-gradient(90deg,var(--clr-primary),var(--clr-accent));opacity:0.2;"></div>
+      </div>
+
+      <div class="reveal delay-200 text-center" style="position:relative;">
+        <div style="width:64px;height:64px;background:var(--clr-accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:var(--shadow-gold);">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:white;line-height:1;">3</span>
+        </div>
+        <h4 style="font-size:1rem;font-weight:600;margin-bottom:8px;">Pemeriksaan Diagnostik</h4>
+        <p style="font-size:0.875rem;color:var(--clr-text-muted);line-height:1.65;">Tes yang relevan dijadwalkan — EKG, laboratorium, ekokardiografi, atau prosedur lain sesuai indikasi klinis.</p>
+        <div aria-hidden="true" class="hide-mobile" style="position:absolute;top:32px;left:calc(50% + 40px);right:calc(-50% + 40px);height:2px;background:linear-gradient(90deg,var(--clr-accent),var(--clr-accent-light));opacity:0.2;"></div>
+      </div>
+
+      <div class="reveal delay-300 text-center">
+        <div style="width:64px;height:64px;background:var(--clr-primary-dark);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:var(--shadow-md);">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:white;line-height:1;">4</span>
+        </div>
+        <h4 style="font-size:1rem;font-weight:600;margin-bottom:8px;">Rencana Perawatan</h4>
+        <p style="font-size:0.875rem;color:var(--clr-text-muted);line-height:1.65;">Diskusi mendalam tentang diagnosis, opsi terapi, dan rencana follow-up jangka panjang yang dipersonalisasi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="reveal grain" style="padding:80px 0;background:var(--clr-primary-dark);position:relative;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;top:-60px;right:-60px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(196,151,58,0.15) 0%,transparent 70%);"></div>
+  <div class="container relative z-10 text-center">
+    <h2 style="font-size:clamp(1.5rem,3vw,2.25rem);color:white;margin-bottom:16px;">
+      Siap Memulai Perjalanan<br />
+      <em style="color:var(--clr-accent-light);">Menuju Jantung Sehat?</em>
+    </h2>
+    <p style="color:rgba(255,255,255,0.7);max-width:480px;margin:0 auto 36px;line-height:1.75;">
+      Jangan tunggu sampai ada gejala. Pencegahan selalu lebih baik dari pengobatan.
+    </p>
+    <a href="/contact/" class="btn btn-gold">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+      Buat Janji Temu Sekarang
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">dr. Ahmad Faris, Sp.JP</div>
+        <div class="footer-brand-title">Spesialis Jantung & Pembuluh Darah</div>
+        <p class="footer-desc">Memberikan pelayanan kardiologi terbaik dengan standar internasional dan sentuhan personal.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Navigasi</h3>
+        <ul class="footer-links">
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/about/">Tentang</a></li>
+          <li><a href="/services/">Layanan</a></li>
+          <li><a href="/contact/">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Layanan</h3>
+        <ul class="footer-links">
+          <li><a href="/services/">Ekokardiografi</a></li>
+          <li><a href="/services/">Kardiologi Intervensi</a></li>
+          <li><a href="/services/">Holter EKG</a></li>
+          <li><a href="/services/">Manajemen Risiko</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Kontak</h3>
+        <ul class="footer-links" style="gap:16px;">
+          <li style="color:rgba(255,255,255,0.65);font-size:0.9rem;line-height:1.6;">RS Jantung Harapan Kita<br />Jakarta Barat 11420</li>
+          <li><a href="tel:+62215551234">(021) 555-1234</a></li>
+          <li><a href="mailto:info@drahmadfarissejp.com">info@drahmadfarissejp.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2025 dr. Ahmad Faris, Sp.JP. Seluruh hak dilindungi.</p>
+      <p class="footer-copyright">Dibuat dengan dedikasi untuk kesehatan jantung Indonesia</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
